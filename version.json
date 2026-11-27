@@ -1,5 +1,5 @@
 {
-  "version": "9.9.9",
+  "version": "0.3.4",
   "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.3/TianBanCardMaker-Setup-0.3.3.exe",
-  "notes": "测试：更新界面长这样。\n第二行。"
+  "notes": "公告与更新检查改为 jsDelivr 优先、GitHub raw 兜底，国内网络更稳。"
 }
