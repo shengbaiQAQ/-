@@ -1,5 +1,5 @@
 {
-  "version": "0.3.1",
-  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.1/TianBanCardMaker-Setup-0.3.1.exe",
-  "notes": "支持 xlsx 导入、衍生属性自建、传奇属性与体积补正、资源自动结算。"
+  "version": "0.3.3",
+  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.3/TianBanCardMaker-Setup-0.3.3.exe",
+  "notes": "公告与更新检查改为 jsDelivr 优先、GitHub raw 兜底，国内网络更稳。"
 }
