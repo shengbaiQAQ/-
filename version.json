@@ -1,5 +1,5 @@
 {
-  "version": "0.3.4",
-  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.4/TianBanCardMaker-Setup-0.3.4.exe",
-  "notes": "更新界面重做、安装向导重做、图标更新，下载支持镜像兜底。"
+  "version": "0.3.5",
+  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.5/TianBanCardMaker-Setup-0.3.5.exe",
+  "notes": "修复导入人物卡不识别购买记录与 XP 总计；公告与更新检查 raw 优先、jsDelivr 兜底；更新界面与安装向导重做；图标更新。"
 }
