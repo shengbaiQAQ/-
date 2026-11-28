@@ -1,5 +1,5 @@
 {
-  "version": "0.3.5",
-  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.5/TianBanCardMaker-Setup-0.3.5.exe",
-  "notes": "修复导入人物卡不识别购买记录与 XP 总计；公告与更新检查 raw 优先、jsDelivr 兜底；更新界面与安装向导重做；图标更新。"
+  "version": "0.3.6",
+  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.6/TianBanCardMaker-Setup-0.3.6.exe",
+  "notes": "建卡 75XP 与怪癖 XP、导入购买记录修复、衍生属性按规则书重算、体积可变小、开始界面与跑过的团、镜像加速下载。"
 }
