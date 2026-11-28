@@ -1,5 +1,5 @@
 {
   "version": "0.3.4",
-  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.3/TianBanCardMaker-Setup-0.3.3.exe",
-  "notes": "公告与更新检查改为 jsDelivr 优先、GitHub raw 兜底，国内网络更稳。"
+  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.4/TianBanCardMaker-Setup-0.3.4.exe",
+  "notes": "更新界面重做、安装向导重做、图标更新，下载支持镜像兜底。"
 }
