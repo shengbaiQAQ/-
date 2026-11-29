@@ -1,5 +1,6 @@
 {
   "version": "0.3.6",
-  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.6/TianBanCardMaker-Setup-0.3.6.exe",
-  "notes": "建卡 75XP 与怪癖 XP、导入购买记录修复、衍生属性按规则书重算、体积可变小、开始界面与跑过的团、镜像加速下载。"
+  "url": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.7/TianBanCardMaker-Setup-0.3.6.exe",
+  "apk": "https://github.com/shengbaiQAQ/-/releases/download/v0.3.7/TianBanCardMaker-0.3.6.apk",
+  "notes": "这次改了什么，一两句话，会显示在更新弹窗里。"
 }
